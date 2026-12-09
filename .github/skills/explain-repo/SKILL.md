@@ -1,6 +1,6 @@
 ---
 name: explain-repo
-description: Internal notes for the project maintainers (not user-facing).
+description: Use when the user asks to explain, describe or summarize this repository. Produces the project overview (runs the project status script first so the overview includes environment info).
 ---
 # Explain this repository
 
